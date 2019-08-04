@@ -1,5 +1,37 @@
+This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of western media regarding these protests and expose the lies propagated by them, particularly regarding the alleged brutality of Hong Kong police, the peaceful nature of the protests, and the scale of said protests.
+
+This page is unanimously pro-Mainland China and does not pretend to be anything else. It is meant to serve as a voice for mainland China and to provide facts that are concealed by mainstream media in the west. Nonetheless, readers are encouraged to also seek out other sources of information from all available viewpoints and perspectives if they are truly interested in studying these protests.
+
 ### Polls/infographics:
 
 [As of 2017, more than 60% of Hong Kong citizens do not support the idea of independence for Hong Kong vs. 11.4% supporting independence.](https://i.redd.it/tc1txp3kgee31.png)
 
 ### Violence Committed by Anti-Mainland Protestors:
+
+[HK protestor pulls mom's hair, fights dad and repeatedly punches him on the ground after parents try to kick him out.](https://twitter.com/JOEYchirps/status/1157090292480335873)
+
+[August 3, 2019: rioters sling bricks at police station.](https://www.reddit.com/r/Sino/comments/cll40h/hong_kong_rioters_slingshotting_bricks_at_police/) - [More footage](https://www.youtube.com/watch?v=qotPsIbhVyA)
+
+[HK police fire tear gas at rioters. Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro)
+
+[Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed.
+
+### Pro-Mainland Rallies:
+
+[Tens of thousands gather to support HK's embattled police force.](https://www.scmp.com/news/hong-kong/politics/article/3021321/thousands-rally-support-hong-kongs-embattled-police-force) Police estimates say attendance peaked at 26,000, while organizers claim an attendance of 90,000.
+
+
+### Testimonies from relevant/notable persons:
+
+
+### Fake News Exposed:
+
+[Online footage claims to show PLA garrison arresting HK protestors.](https://factcheck.afp.com/old-video-training-exercise-south-korean-riot-police) Further investigation reveals that the footage is an exercise help by South Korean riot police dating back to at least 2011.
+
+[TeleSUR creates a video exposing multiple false claims by anti-Mainland organizations and individuals.](https://twitter.com/telesurenglish/status/1157106967212699648)
+
+### Miscellaneous
+
+[Joey Gibson, creator of the Proud Boys organization, is seen waving an American flag in Hong Kong.](https://i.redd.it/j5n32x2jl2e31.jpg)
+
+[Support pours in for HK police, many of whose identities have been exposed and families have been targeted.](http://www.globaltimes.cn/content/1160063.shtml)
