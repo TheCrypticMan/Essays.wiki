@@ -36,7 +36,7 @@
 
 ### Miscellaneous
 
-* [Joey Gibson, creator of the Proud Boys organization, is seen waving an American flag in Hong Kong.](https://i.redd.it/j5n32x2jl2e31.jpg)
+* [Joey Gibson, creator of the Proud Boys organization, is seen waving an American flag in Hong Kong during the protests.](https://i.redd.it/j5n32x2jl2e31.jpg)
 
 * [Support pours in for HK police, many of whose identities have been exposed.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
 
