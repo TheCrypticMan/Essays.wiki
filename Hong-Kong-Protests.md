@@ -1,6 +1,8 @@
-**_This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of anti-China media and organizations regarding these protests, and to expose the lies propagated by them, particularly regarding the alleged brutality of Hong Kong police, the peaceful nature of the protests, and the scale of said protests._**
+**_This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of anti-China media and organizations regarding these protests, and to expose the lies propagated by them, particularly regarding the alleged brutality of Hong Kong police, the acclaimed eaceful nature of the protests, and the scale of said protests._**
 
 **_This page is unanimously pro-Mainland China and does not pretend to be anything else. It is meant to serve as a voice for mainland China and to provide facts that are concealed by mainstream media in the west. Nonetheless, readers are encouraged to also seek out other sources of information from all available viewpoints and perspectives if they are truly interested in studying these protests._**
+
+### Background behind the protests:
 
 ### Polls/infographics:
 
@@ -8,13 +10,13 @@
 
 ### Violence Committed by Anti-Mainland Protestors:
 
-[HK protestor pulls mom's hair, fights dad and repeatedly punches him on the ground](https://twitter.com/JOEYchirps/status/1157090292480335873) after parents try to kick him out.
+[HK protestor pulls mom's hair, hurls dad to the ground and proceeds to repeatedly bash his head](https://twitter.com/JOEYchirps/status/1157090292480335873) after parents try to kick him out.
 
 August 3, 2019: [rioters sling bricks at police station.](https://www.reddit.com/r/Sino/comments/cll40h/hong_kong_rioters_slingshotting_bricks_at_police/) - [More footage](https://www.youtube.com/watch?v=qotPsIbhVyA)
 
-HK police fire tear gas at rioters. [Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro)
+HK police fire tear gas at rioters. [Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro) This happens after a march in Mong Kok was approved in the last minute, but the protestors proceed to veer off the approved route and incidents of vandalism are recorded, including against the Tsim Sha Tsui Police Station. Many other incidents occur leading up to the petrol bombs being thrown, including one incident where four black-clad protestors lower the PRC flag and throw it into the sea.
 
-[Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed.
+[Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed, and they are to be released on a $1000 bail.
 
 ### Pro-Mainland Rallies:
 
