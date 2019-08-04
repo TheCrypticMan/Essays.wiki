@@ -40,4 +40,4 @@
 
 * [Support pours in for HK police, many of whose identities have been exposed.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
 
-* [Trump openly refers to the Hong Kong protests as 'riots'](https://www.youtube.com/watch?v=xhEUXKNwekc&feature=youtu.be&t=224) upon being questioned by journalists, August 1, 2019.
+* [Trump openly refers to the Hong Kong protests as 'riots'](https://www.youtube.com/watch?v=xhEUXKNwekc&feature=youtu.be&t=224) upon being interviewed by journalists, August 1, 2019.
