@@ -8,17 +8,17 @@
 
 ### Violence Committed by Anti-Mainland Protestors:
 
-[HK protestor pulls mom's hair, fights dad and repeatedly punches him on the ground after parents try to kick him out.](https://twitter.com/JOEYchirps/status/1157090292480335873)
+[HK protestor pulls mom's hair, fights dad and repeatedly punches him on the ground](https://twitter.com/JOEYchirps/status/1157090292480335873) after parents try to kick him out.
 
-[August 3, 2019: rioters sling bricks at police station.](https://www.reddit.com/r/Sino/comments/cll40h/hong_kong_rioters_slingshotting_bricks_at_police/) - [More footage](https://www.youtube.com/watch?v=qotPsIbhVyA)
+August 3, 2019: [rioters sling bricks at police station.](https://www.reddit.com/r/Sino/comments/cll40h/hong_kong_rioters_slingshotting_bricks_at_police/) - [More footage](https://www.youtube.com/watch?v=qotPsIbhVyA)
 
-[HK police fire tear gas at rioters. Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro)
+HK police fire tear gas at rioters. [Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro)
 
 [Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed.
 
 ### Pro-Mainland Rallies:
 
-[Tens of thousands gather to support HK's embattled police force.](https://www.scmp.com/news/hong-kong/politics/article/3021321/thousands-rally-support-hong-kongs-embattled-police-force) Police estimates say attendance peaked at 26,000, while organizers claim an attendance of 90,000.
+August 3, 2019: [Tens of thousands gather to support HK's embattled police force.](https://www.scmp.com/news/hong-kong/politics/article/3021321/thousands-rally-support-hong-kongs-embattled-police-force) Police estimates say attendance peaked at 26,000, while organizers claim an attendance of 90,000.
 
 
 ### Testimonies from relevant/notable persons:
@@ -28,10 +28,10 @@
 
 [Online footage claims to show PLA garrison arresting HK protestors.](https://factcheck.afp.com/old-video-training-exercise-south-korean-riot-police) Further investigation reveals that the footage is an exercise help by South Korean riot police dating back to at least 2011.
 
-[TeleSUR creates a video exposing multiple false claims by anti-Mainland organizations and individuals.](https://twitter.com/telesurenglish/status/1157106967212699648)
+[TeleSUR creates a video exposing multiple false claims by anti-Mainland organizations and individuals.](https://twitter.com/telesurenglish/status/1157106967212699648) These claims include: the aforementioned misleading footage of South Korean riot police (gained over a million views on social media), and an elderly woman who was shown as defending protestors when she was, in fact, asking them to leave.
 
 ### Miscellaneous
 
 [Joey Gibson, creator of the Proud Boys organization, is seen waving an American flag in Hong Kong.](https://i.redd.it/j5n32x2jl2e31.jpg)
 
-[Support pours in for HK police, many of whose identities have been exposed and families have been targeted.](http://www.globaltimes.cn/content/1160063.shtml)
+[Support pours in for HK police, many of whose identities have been exposed.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
