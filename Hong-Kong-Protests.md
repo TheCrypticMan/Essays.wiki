@@ -16,7 +16,7 @@ August 3, 2019: [rioters sling bricks at police station.](https://www.reddit.com
 
 HK police fire tear gas at rioters. [Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro) This happens after a march in Mong Kok was approved in the last minute, but the protestors proceed to veer off the approved route and incidents of vandalism are recorded, including against the Tsim Sha Tsui Police Station. Many other incidents occur leading up to the petrol bombs being thrown, including one incident where four black-clad protestors lower the PRC flag and throw it into the sea.
 
-[Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed, and the detained individuals are to be released on a $1000 bail.
+[Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed, and the arrested individuals are to be released on a $1000 bail.
 
 ### Pro-Mainland Rallies:
 
