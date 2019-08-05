@@ -1,4 +1,4 @@
-**_This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of anti-China media and organizations regarding these protests, and to expose the lies propagated by them, particularly regarding the alleged brutality of Hong Kong police, the acclaimed eaceful nature of the protests, and the scale of said protests._**
+**_This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of anti-China media and organizations regarding these protests, and to expose the lies propagated by them, particularly regarding the alleged brutality of Hong Kong police, the acclaimed peaceful nature of the protests, and the scale of said protests._**
 
 **_This page is unanimously pro-China and does not pretend to be anything else. It is meant to serve as a voice for mainland China and to provide facts that are concealed by mainstream media in the west. Nonetheless, readers are encouraged to also seek out other sources of information from all available viewpoints and perspectives if they are truly interested in studying these protests._**
 
@@ -12,7 +12,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 ### Polls/infographics:
 
-* [As of 2017, more than 60% of Hong Kong citizens do not support the idea of independence for Hong Kong vs. 11.4% supporting independence.](https://i.redd.it/tc1txp3kgee31.png) Less than a year before this, the ratio was 57.4 % to 17.6%, suggesting a growing degree of assimilation of HK and mainland China. The source is the Chinese University of Hong Kong, whose faculty and students have shown support a similar HK protest called the Umbrella movement in 2014.
+* [As of 2017, more than 60% of Hong Kong citizens do not support the idea of independence for Hong Kong vs. 11.4% supporting independence.](https://i.redd.it/tc1txp3kgee31.png) Less than a year before this, the ratio was 57.4 % to 17.6%, suggesting a growing degree of assimilation of HK and mainland China. The source is the Chinese University of Hong Kong, some of whose faculty and students have previously shown support a similar HK protest called the [Umbrella movement](https://www.moonofalabama.org/2014/09/the-ned-hong-kong-riots.html) in 2014.
 
 ### Violence Committed by Anti-Mainland Protestors:
 
