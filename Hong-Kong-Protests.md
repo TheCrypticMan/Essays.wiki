@@ -12,7 +12,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 ### Polls/infographics:
 
-* [As of 2017, more than 60% of Hong Kong citizens do not support the idea of independence for Hong Kong vs. 11.4% supporting independence.](https://i.redd.it/tc1txp3kgee31.png) Less than a year before this, the ratio was 57.4 % to 17.6%, suggesting a growing degree of assimilation of Hong Kong and mainland China.
+* [As of 2017, more than 60% of Hong Kong citizens do not support the idea of independence for Hong Kong vs. 11.4% supporting independence.](https://i.redd.it/tc1txp3kgee31.png) Less than a year before this, the ratio was 57.4 % to 17.6%, suggesting a growing degree of assimilation of HK and mainland China. The source is the Chinese University of Hong Kong, whose faculty and students have shown support a similar HK protest called the Umbrella movement in 2014.
 
 ### Violence Committed by Anti-Mainland Protestors:
 
