@@ -53,7 +53,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 ***
 
-# Testimonies from relevant/notable persons
+# Testimonies from Relevant/Notable Persons
 
 * July 31, 2019: Tung Chee Hwa, former leader of Hong Kong, [publicly accuses the United States and Taiwan of fermenting and orchestrating the protests.](https://www.scmp.com/news/hong-kong/politics/article/3020829/former-hong-kong-leader-tung-chee-hwa-accuses-united-states) Tung explains his reasoning by pointing to the sudden escalation of violence and how unusually organized the protestors were, noting how quickly the slogan "Oppose the extradition bill" turned to "Liberate Hong Kong, the revolution of our times". This is unsurprising in light of the US' track record: the [1996 meddling in Russia's elections](https://www.globalresearch.ca/us-meddling-in-1996-russian-elections-in-support-of-boris-yeltsin/5568288), [2004 Orange Revolution in Ukraine](https://en.wikipedia.org/wiki/Orange_Revolution), [2011 coup against Libya](https://www.peacenews.info/node/6280/coup-against-gaddafi), [involvement in Ukraine's Maidan in 2014](https://www.sott.net/article/393740-US-Staged-a-Coup-in-Ukraine-Heres-Why-and-How), [Operation Timber Sycamore](https://en.wikipedia.org/wiki/Timber_Sycamore), [and very blatant century-long string of meddling in Venezuela](https://www.globalresearch.ca/the-history-and-hypocrisy-of-us-meddling-in-venezuela/5666891) all barely scratch the surface of a topic that is far too long to cover in a single post. Tung attributes a part of the problem to be the result of young people venting their helplessness in light of HK's housing crisis and growing economic irrelevance, and that these problems can be solved with the help of Beijing.
 
