@@ -71,6 +71,10 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * July 18, 2019: HK police [organize an entire operation](https://www.scmp.com/news/hong-kong/law-and-crime/article/3019058/hong-kong-police-leaders-ordered-sha-tin-rescue) to rescue 20 elite officers besieged by protestors at New Town Plaza. The besieged police officers were cornered and protestors hurled insults, and later physical objects such as water bottles and helmets at them. Several officers were injured, despite being armed with lethal weapons and not resorting to their use.
 
+* July 16, 2019: [Blackshirt protestors surround and proceed to beat up an elderly man.](https://twitter.com/CarlZha/status/1151073464205242368) Several rioters proceed to kick and beat the elderly man after he is knocked to the ground.
+
+* July 14, 2019: [Protestor assaults police constable, then bites off another officer's finger.](https://www.scmp.com/news/hong-kong/law-and-crime/article/3018831/hong-kong-protester-appears-court-accused-biting) This happens amid unprecedented violence in Sha Tin, in which seven police officers are wounded and two police officers lose fingers. 
+
 
 ***
 
