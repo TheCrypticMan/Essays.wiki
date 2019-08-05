@@ -2,7 +2,7 @@
 ***
 **_This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of anti-Chinese media and organizations regarding these protests, and to expose the lies propagated by them, particularly regarding the reasons behind the protests, the alleged brutality of Hong Kong's police force, the acclaimed peaceful nature of the protests, and the scale of said protests._**
 
-**_This page is unanimously pro-China and does not pretend to be anything else; it is meant to serve as a voice for mainland China and to provide facts that are concealed by mainstream media in the west. All sources of information are biased, and the only difference is that this page does not hide this fact. On the contrary, we encourage any individuals who want to seriously study the protests to listen to a variety of sources from many different perspectives before forming a concrete opinion. This page is only meant to record facts that are systematically ignored by anti-Chinese media._**
+**_This page is unanimously pro-China and does not pretend to be anything else; it is meant to serve as a voice for mainland China and to provide facts that are concealed or underreported by biased media outlets. All sources of information are biased, and the only difference is that this page does not hide this fact. On the contrary, we encourage any individuals who want to seriously study the protests to listen to a variety of sources from many different perspectives before forming a concrete opinion. This page is only meant to record facts that are systematically ignored by anti-Chinese media._**
 
 
 ## **Contents**
@@ -68,6 +68,8 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 * [Online footage claims to show PLA garrison arresting HK protestors.](https://factcheck.afp.com/old-video-training-exercise-south-korean-riot-police) Further investigation reveals that the footage is an exercise help by South Korean riot police dating back to at least 2011.
 
 * [TeleSUR creates a video exposing multiple false claims by anti-Mainland organizations and individuals.](https://twitter.com/telesurenglish/status/1157106967212699648) These claims include: the aforementioned misleading footage of South Korean riot police (gained over a million views on social media), and an elderly woman who was shown as defending protestors when she was, in fact, asking them to leave.
+
+* https://www.youtube.com/watch?v=nHOnxXwdBxU&feature=youtu.be
 
 # Miscellaneous
 
