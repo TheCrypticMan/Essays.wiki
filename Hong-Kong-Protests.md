@@ -35,7 +35,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * [HK protestor pulls mom's hair, hurls dad to the ground and proceeds to repeatedly bash his head](https://twitter.com/JOEYchirps/status/1157090292480335873) after parents try to kick him out.
 
-* August 5, 2019: [rioters hurl firebombs at a police station](https://reddit-uploaded-video.s3-accelerate.amazonaws.com/t2_gfqhl%2Fi3vl5aa8qme31), evidently aiming to burn the vehicles parked next to it.
+* August 5, 2019: [rioters hurl firebombs at a police station](https://reddit-uploaded-video.s3-accelerate.amazonaws.com/t2_gfqhl%2Fi3vl5aa8qme31) in Tsuen Wan district, evidently aiming to burn the vehicles parked next to it.
 
 * August 5, 2019: [rioters block traffic, surround and a vandalize car with driver still inside.](https://www.theguardian.com/world/live/2019/aug/05/hong-kong-protest-brings-city-to-standstill-ahead-of-carrie-lam-statement-live?page=with:block-5d47b7398f08c7e177d44bd9) Even while reporting on this incident, The British news outlet _The Guardian_ manages to take a pro-protestor stance, comparing the driver to the [Charlottesville car attack](https://en.wikipedia.org/wiki/Charlottesville_car_attack), and making the fairly ridiculous implication that the rioters wanted to ["assist"](https://youtu.be/9Z3LaHmXkYk?t=28) the driver. This is done despite claiming just seconds earlier that the driver was forced out of the car and their own video showing the car's front window having been [clearly damaged.](https://youtu.be/9Z3LaHmXkYk?t=3)
 
