@@ -39,7 +39,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * August 3, 2019: [rioters violently harass and repeatedly attack a man.](https://www.youtube.com/watch?v=MmbRh_S_dhY) After other people manage to briefly halt the violence and try to escort the man away, the rioters are seen following him and attacking again. An individual then pours some unknown liquid over the man.
 
-* August 3, 2019: [rioters sling bricks at police station.](https://www.reddit.com/r/Sino/comments/cll40h/hong_kong_rioters_slingshotting_bricks_at_police/) - [More footage](https://www.youtube.com/watch?v=qotPsIbhVyA) showing lasers and eggs being used to damage and deface Tseung Kwan O police station on August 4, 2019.
+* August 3, 2019: [rioters sling bricks at police station.](https://www.reddit.com/r/Sino/comments/cll40h/hong_kong_rioters_slingshotting_bricks_at_police/) - [More footage](https://www.youtube.com/watch?v=qotPsIbhVyA) showing lasers and eggs being used to damage and deface Tseung Kwan O police station.
 
 * HK police fire tear gas at rioters. [Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro) This happens after a march in Mong Kok was approved in the last minute, but the protestors proceed to veer off the approved route and incidents of vandalism are recorded, including against the Tsim Sha Tsui Police Station. Many other incidents occur leading up to the petrol bombs being thrown, including one incident where four black-clad protestors lower the PRC flag and throw it into the sea.
 
