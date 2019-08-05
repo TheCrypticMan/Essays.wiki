@@ -82,9 +82,9 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * [Support pours in for HK police, many of whose identities have been deliberately exposed and leaked.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
 
-* July 20, 2019: Organizers claim an attendance of 316,000 while police say 106,000 attended [a rally in Tamar park](https://www.scmp.com/news/hong-kong/politics/article/3019450/government-supporters-turn-out-hundreds-thousands-hong-kong) supporting HK's police force. Attendees call for the police to be respected amid the riots, carrying the slogan _Safeguard Hong Kong_.
+* July 20, 2019: Organizers claim an attendance of 316,000 while police say 106,000 attended [a rally in Tamar Park](https://www.scmp.com/news/hong-kong/politics/article/3019450/government-supporters-turn-out-hundreds-thousands-hong-kong) supporting HK's police force. Attendees call for the police to be respected amid the riots, carrying the slogan [_Safeguard Hong Kong_.](https://www.youtube.com/watch?v=Z8e2zWzmP2g&feature=youtu.be)
 
-* 30 June, 2019: [A counter-protest is held in Tamar park](https://www.scmp.com/news/hong-kong/politics/article/3016689/thousands-gather-tamar-park-support-hong-kong-police-and) supporting Hong Kong's embattled police force. Organizers claim an attendance of 165,000 while police put the number at 53,000. Some of the demonstrators wave the flag and play the anthem of the PRC.
+* 30 June, 2019: [A counter-protest is held in Tamar Park](https://www.scmp.com/news/hong-kong/politics/article/3016689/thousands-gather-tamar-park-support-hong-kong-police-and) supporting Hong Kong's embattled police force. Organizers claim an attendance of 165,000 while police put the number at 53,000. Some of the demonstrators wave the flag and play the anthem of the PRC.
 
 ***
 
