@@ -53,6 +53,8 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * July 28, 2019: [An individual posts their experiences of being in the area of a HK protest](https://www.reddit.com/r/Sino/comments/ciw0op/my_photos_of_the_hong_kong_protest_causeway_bay/) in Causeway Bay. Testimony includes seeing blackshirt protestors ripping up pedestrian street fences and using them as barricades, as well as being assaulted by four blackshirts trying to force them to delete photos. Pictures of [barricaded streets](https://imgur.com/P05F1CT) and [vandalism](https://imgur.com/yPWCqQ5) are included in the post.
 
+* July 24, 2019: SCMP (HK-based outlet) posts a [video of clashes between pro-HK and pro-mainland parties.](https://www.youtube.com/watch?time_continue=10&v=4den52cRFfY) HK crowd is clearly seen as the more violent one, as some of its members begin physically attacking mainland students and then proceed to shout racial slurs and insults as they retreat.
+
 ***
 
 # Pro-China Rallies and Demonstrations
