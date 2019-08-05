@@ -7,9 +7,15 @@
 
 ## **Contents**
 ***
+* [Background and History behind the protests](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#background-behind-the-protests)
+* [Important Polls and Infographics](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#pollsinfographics)
+* [Acts of Violence Committed by Protestors](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#violence-committed-by-anti-mainland-protestors)
+* [Pro-China Rallies and Demonstrations](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#pro-mainland-rallies)
+* [Testimonies from Important/Notable Persons](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#testimonies-from-relevantnotable-persons)
+* [Debunking Fake News and False Rumours](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#fake-news-exposed)
+*[Miscellaneous](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#miscellaneous)
 
-
-### Background behind the protests:
+### Background and History behind the protests:
 
 [Around February 13, 2018, 19 year-old Chan Tung-kai murdered his pregnant girlfriend](https://nextshark.com/hong-kong-man-kills-girlfriend-leaves-body-suitcase-train-station-taiwan/), 20 year-old Poon Hiu-wing, in a Taiwanese hotel. After dumping her body in a suitcase outside the hotel, Chan returned to Hong Kong where he admitted to the crime.
 
@@ -19,13 +25,13 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 ***
 
-### Polls/infographics:
+### Important Polls/infographics:
 
 * [As of 2017, more than 60% of Hong Kong citizens do not support the idea of independence for Hong Kong vs. 11.4% supporting independence.](https://i.redd.it/tc1txp3kgee31.png) Less than a year before this, the ratio was 57.4 % to 17.6%, suggesting a growing degree of assimilation of HK and mainland China. The source is the Chinese University of Hong Kong, some of whose faculty and students have previously shown support a similar HK protest called the [Umbrella movement](https://www.moonofalabama.org/2014/09/the-ned-hong-kong-riots.html) in 2014.
 
 ***
 
-### Violence Committed by Anti-Mainland Protestors:
+### Violence Committed by Protestors:
 
 * [HK protestor pulls mom's hair, hurls dad to the ground and proceeds to repeatedly bash his head](https://twitter.com/JOEYchirps/status/1157090292480335873) after parents try to kick him out.
 
@@ -39,7 +45,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 ***
 
-### Pro-Mainland Rallies:
+### Pro-China Rallies and Demonstrations:
 
 * August 3, 2019: [Tens of thousands gather to support HK's embattled police force.](https://www.scmp.com/news/hong-kong/politics/article/3021321/thousands-rally-support-hong-kongs-embattled-police-force) Police estimates say attendance peaked at 26,000, while organizers claim an attendance of 90,000.
 
@@ -50,6 +56,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * July 31, 2019: Tung Chee Hwa, former leader of Hong Kong, [publicly accuses the United States and Taiwan of fermenting and orchestrating the protests.](https://www.scmp.com/news/hong-kong/politics/article/3020829/former-hong-kong-leader-tung-chee-hwa-accuses-united-states) Tung explains his reasoning by pointing to the sudden escalation of violence and how unusually organized the protestors were, noting how quickly the slogan "Oppose the extradition bill" turned to "Liberate Hong Kong, the revolution of our times". This is unsurprising in light of the US' track record: the [1996 meddling in Russia's elections](https://www.globalresearch.ca/us-meddling-in-1996-russian-elections-in-support-of-boris-yeltsin/5568288), [2004 Orange Revolution in Ukraine](https://en.wikipedia.org/wiki/Orange_Revolution), [2011 coup against Libya](https://www.peacenews.info/node/6280/coup-against-gaddafi), [involvement in Ukraine's Maidan in 2014](https://www.sott.net/article/393740-US-Staged-a-Coup-in-Ukraine-Heres-Why-and-How), [Operation Timber Sycamore](https://en.wikipedia.org/wiki/Timber_Sycamore), [and very blatant century-long string of meddling in Venezuela](https://www.globalresearch.ca/the-history-and-hypocrisy-of-us-meddling-in-venezuela/5666891) all barely scratch the surface of a topic that is far too long to cover in a single post. Tung attributes a part of the problem to be the result of young people venting their helplessness in light of HK's housing crisis and growing economic irrelevance, and that these problems can be solved with the help of Beijing.
 
+* [Trump openly refers to the Hong Kong protests as 'riots'](https://www.youtube.com/watch?v=xhEUXKNwekc&feature=youtu.be&t=224) upon being interviewed by journalists, August 1, 2019.
 
 ***
 
@@ -67,4 +74,3 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * [Support pours in for HK police, many of whose identities have been exposed.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
 
-* [Trump openly refers to the Hong Kong protests as 'riots'](https://www.youtube.com/watch?v=xhEUXKNwekc&feature=youtu.be&t=224) upon being interviewed by journalists, August 1, 2019.
