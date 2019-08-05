@@ -43,6 +43,8 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * [Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed, and the arrested individuals are to be released on a $1000 bail.
 
+* July 30, 2019: [A large mob of protestors violently chase after five retreating police officers.](https://twitter.com/StellaLeeHKnews/status/1156261226021654528) The protestors throw water bottles and umbrellas at the officers as they are backing, and then running, away. Several individuals then hit the officers across the back with more umbrellas and a plastic frame.
+
 ***
 
 # Pro-China Rallies and Demonstrations
