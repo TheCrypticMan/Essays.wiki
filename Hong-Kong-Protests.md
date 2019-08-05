@@ -12,7 +12,7 @@
 * [Acts of Violence Committed by Protestors](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#violence-committed-by-protestors)
 * [Pro-China Rallies and Demonstrations](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#pro-china-rallies-and-demonstrations)
 * [Testimonies from Important/Notable Persons](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#testimonies-from-relevantnotable-persons)
-* [Debunking Fake News and False Rumours](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#fake-news-exposed)
+* [Debunking Fake News and False Rumours](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#debunking-fake-news-and-false-rumours)
 * [Miscellaneous](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#miscellaneous)
 
 ### Background and Reasons behind the Protest
