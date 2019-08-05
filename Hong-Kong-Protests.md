@@ -114,4 +114,4 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 * [A professional crier, who has shown up to multiple events surrounding the protests and engaged in fake drama, is exposed](https://www.youtube.com/watch?v=fHv5tqgWRuo)
 
-* After becoming confrontational with pro-China individuals, a woman is lightly nudged. [She then proceeds to very obviously fake a fall while calling security.](https://www.youtube.com/watch?v=C1rUn9GJVBQ&feature=youtu.be&t=360)
+* After becoming confrontational with pro-China individuals, a woman is lightly nudged. [She then proceeds to very obviously fake a fall while calling for security.](https://www.youtube.com/watch?v=C1rUn9GJVBQ&feature=youtu.be&t=360)
