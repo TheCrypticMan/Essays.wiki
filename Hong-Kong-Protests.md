@@ -67,9 +67,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * [Online footage claims to show PLA garrison arresting HK protestors.](https://factcheck.afp.com/old-video-training-exercise-south-korean-riot-police) Further investigation reveals that the footage is an exercise help by South Korean riot police dating back to at least 2011.
 
-* [TeleSUR creates a video exposing multiple false claims by anti-Mainland organizations and individuals.](https://twitter.com/telesurenglish/status/1157106967212699648) These claims include: the aforementioned misleading footage of South Korean riot police (gained over a million views on social media), and an elderly woman who was shown as defending protestors when she was, in fact, asking them to leave.
-
-* https://www.youtube.com/watch?v=nHOnxXwdBxU&feature=youtu.be
+* [TeleSUR creates a video exposing multiple false claims by anti-Mainland organizations and individuals.](https://twitter.com/telesurenglish/status/1157106967212699648) These claims include: the aforementioned misleading footage of South Korean riot police (gained over a million views on social media), and [an elderly woman who was shown as defending protestors](https://blogs.spectator.co.uk/2019/07/what-my-viral-hong-kong-protest-picture-taught-me-about-fake-news/) when she was, in fact, asking them to leave.
 
 # Miscellaneous
 
