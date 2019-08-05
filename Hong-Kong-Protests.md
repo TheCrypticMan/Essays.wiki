@@ -57,6 +57,8 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * July 23, 2019: Blackshirt rioters [attack and knock a random passer-by unconscious.](https://twitter.com/Edward_Tse/status/1153670954247020545) After the mob begins shouting at the man, another man urges him to back away and he and leaves, causing the mob to give chase, knock the man to the ground, and proceed to beat and kick him until he is unconscious.
 
+* July 23, 2019: Rioters [vandalize the graves](https://i.imgur.com/BZDKWtF.jpg) of the parents of Junius Ho - a famous HK lawyer and politician.
+
 ***
 
 # Pro-China Rallies and Demonstrations
