@@ -67,7 +67,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * [TeleSUR creates a video exposing multiple false claims by anti-Mainland organizations and individuals.](https://twitter.com/telesurenglish/status/1157106967212699648) These claims include: the aforementioned misleading footage of South Korean riot police (gained over a million views on social media), and an elderly woman who was shown as defending protestors when she was, in fact, asking them to leave.
 
-### Miscellaneous
+# Miscellaneous
 
 * [Joey Gibson, creator of the Proud Boys organization, is seen waving an American flag in Hong Kong during the protests.](https://i.redd.it/j5n32x2jl2e31.jpg)
 
