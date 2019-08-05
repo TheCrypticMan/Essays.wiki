@@ -7,7 +7,7 @@
 
 ## **Contents**
 ***
-* [Background and History behind the protests](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#background-behind-the-protests)
+* [Background and Reasons behind the Protest](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#background-behind-the-protests)
 * [Important Polls and Infographics](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#pollsinfographics)
 * [Acts of Violence Committed by Protestors](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#violence-committed-by-anti-mainland-protestors)
 * [Pro-China Rallies and Demonstrations](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#pro-mainland-rallies)
@@ -15,7 +15,7 @@
 * [Debunking Fake News and False Rumours](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#fake-news-exposed)
 *[Miscellaneous](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#miscellaneous)
 
-### Background and History behind the protests:
+### Background and Reasons behind the Protest:
 
 [Around February 13, 2018, 19 year-old Chan Tung-kai murdered his pregnant girlfriend](https://nextshark.com/hong-kong-man-kills-girlfriend-leaves-body-suitcase-train-station-taiwan/), 20 year-old Poon Hiu-wing, in a Taiwanese hotel. After dumping her body in a suitcase outside the hotel, Chan returned to Hong Kong where he admitted to the crime.
 
