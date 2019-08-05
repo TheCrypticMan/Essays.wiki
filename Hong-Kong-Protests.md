@@ -1,6 +1,13 @@
+
+***
 **_This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of anti-China media and organizations regarding these protests, and to expose the lies propagated by them, particularly regarding the alleged brutality of Hong Kong police, the acclaimed peaceful nature of the protests, and the scale of said protests._**
 
 **_This page is unanimously pro-China and does not pretend to be anything else. It is meant to serve as a voice for mainland China and to provide facts that are concealed by mainstream media in the west. Nonetheless, readers are encouraged to also seek out other sources of information from all available viewpoints and perspectives if they are truly interested in studying these protests._**
+
+
+## **Contents**
+***
+
 
 ### Background behind the protests:
 
@@ -10,9 +17,13 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 [The first demonstrations against the bill took place on March 31, 2019](https://en.wikipedia.org/wiki/2019_Hong_Kong_anti-extradition_bill_protests#31_March_demonstration), and included several thousand attendees. Several more demonstrations were held with the largest of these being the annual July 1 march, which saw an attendance of over 250,000 people according to facial recognition software. Protest demands grew to include: [withdrawing the extradition bill, rescinding the characterization of the protests as 'riots', discharging all arrested protestors, launching an independent inquiry to crack down on police misconduct, and the resignation of Hong Kong's Chief Executive, Carrie Lam.](https://www.scmp.com/comment/opinion/article/3021262/protest-demands-are-impossible-meet) Although this should be an internal matter for China, many foreign individuals and governments including [Australia](https://www.bbc.com/news/world-australia-49159820), [Canada](https://www.bbc.com/news/world-australia-49159820), [Britain](https://www.thesun.co.uk/news/9414426/britain-support-hong-kong-protests/), [Singapore](https://www.usnews.com/news/best-countries/articles/2019-07-09/singapore-residents-support-hong-kong-protests-report-says), and [other pro-western countries and NGO's](https://www.theguardian.com/world/2019/jun/13/global-reaction-hong-kong-protest-rights-trump-may) have been extremely vocal in backing the protestors.
 
+***
+
 ### Polls/infographics:
 
 * [As of 2017, more than 60% of Hong Kong citizens do not support the idea of independence for Hong Kong vs. 11.4% supporting independence.](https://i.redd.it/tc1txp3kgee31.png) Less than a year before this, the ratio was 57.4 % to 17.6%, suggesting a growing degree of assimilation of HK and mainland China. The source is the Chinese University of Hong Kong, some of whose faculty and students have previously shown support a similar HK protest called the [Umbrella movement](https://www.moonofalabama.org/2014/09/the-ned-hong-kong-riots.html) in 2014.
+
+***
 
 ### Violence Committed by Anti-Mainland Protestors:
 
@@ -26,15 +37,21 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * [Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed, and the arrested individuals are to be released on a $1000 bail.
 
+***
+
 ### Pro-Mainland Rallies:
 
 * August 3, 2019: [Tens of thousands gather to support HK's embattled police force.](https://www.scmp.com/news/hong-kong/politics/article/3021321/thousands-rally-support-hong-kongs-embattled-police-force) Police estimates say attendance peaked at 26,000, while organizers claim an attendance of 90,000.
 
 
+***
+
 ### Testimonies from relevant/notable persons:
 
 * July 31, 2019: Tung Chee Hwa, former leader of Hong Kong, [publicly accuses the United States and Taiwan of fermenting and orchestrating the protests.](https://www.scmp.com/news/hong-kong/politics/article/3020829/former-hong-kong-leader-tung-chee-hwa-accuses-united-states) Tung explains his reasoning by pointing to the sudden escalation of violence and how unusually organized the protestors were, noting how quickly the slogan "Oppose the extradition bill" turned to "Liberate Hong Kong, the revolution of our times". This is unsurprising in light of the US' track record: the [1996 meddling in Russia's elections](https://www.globalresearch.ca/us-meddling-in-1996-russian-elections-in-support-of-boris-yeltsin/5568288), [2004 Orange Revolution in Ukraine](https://en.wikipedia.org/wiki/Orange_Revolution), [2011 coup against Libya](https://www.peacenews.info/node/6280/coup-against-gaddafi), [involvement in Ukraine's Maidan in 2014](https://www.sott.net/article/393740-US-Staged-a-Coup-in-Ukraine-Heres-Why-and-How), [Operation Timber Sycamore](https://en.wikipedia.org/wiki/Timber_Sycamore), [and very blatant century-long string of meddling in Venezuela](https://www.globalresearch.ca/the-history-and-hypocrisy-of-us-meddling-in-venezuela/5666891) all barely scratch the surface of a topic that is far too long to cover in a single post. Tung attributes a part of the problem to be the result of young people venting their helplessness in light of HK's housing crisis and growing economic irrelevance, and that these problems can be solved with the help of Beijing.
 
+
+***
 
 ### Fake News Exposed:
 
