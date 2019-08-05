@@ -75,7 +75,7 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 * July 16, 2019: [Blackshirt protestors surround and proceed to beat up an elderly man.](https://twitter.com/CarlZha/status/1151073464205242368) Several rioters proceed to kick and beat the elderly man after he is knocked to the ground.
 
-* July 14, 2019: [Protestor assaults police constable, then bites off another officer's finger.](https://www.scmp.com/news/hong-kong/law-and-crime/article/3018831/hong-kong-protester-appears-court-accused-biting) This happens amid unprecedented violence in Sha Tin, in which seven police officers are wounded and two police officers lose fingers. 
+* July 14, 2019: [Protestor assaults police constable, then bites off another officer's finger.](https://www.scmp.com/news/hong-kong/law-and-crime/article/3018831/hong-kong-protester-appears-court-accused-biting) This happens amid [unprecedented violence](https://www.reddit.com/r/Sino/comments/cd75q0/hong_kong_protestors_brutally_beat_onduty/) in Sha Tin, in which seven police officers are wounded and two police officers lose fingers. 
 
 
 ***
