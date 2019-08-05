@@ -1,6 +1,6 @@
 
 ***
-**_This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of anti-China media and organizations regarding these protests, and to expose the lies propagated by them, particularly regarding the alleged brutality of Hong Kong police, the acclaimed peaceful nature of the protests, and the scale of said protests._**
+**_This is a public archive of information regarding the pro-democracy protests and riots that took place in Hong Kong starting in the summer of 2019. The purpose of this archive is to dispel the narratives of anti-Chinese media and organizations regarding these protests, and to expose the lies propagated by them, particularly regarding the reasons behind the protests, the alleged brutality of Hong Kong's police force, the acclaimed peaceful nature of the protests, and the scale of said protests._**
 
 **_This page is unanimously pro-China and does not pretend to be anything else. It is meant to serve as a voice for mainland China and to provide facts that are concealed by mainstream media in the west. Nonetheless, readers are encouraged to also seek out other sources of information from all available viewpoints and perspectives if they are truly interested in studying these protests._**
 
