@@ -4,6 +4,12 @@
 
 ### Background behind the protests:
 
+[Around February 13, 2018, 19 year-old Chan Tung-kai murdered his pregnant girlfriend](https://nextshark.com/hong-kong-man-kills-girlfriend-leaves-body-suitcase-train-station-taiwan/), 20 year-old Poon Hiu-wing, in a Taiwanese hotel. After dumping her body in a suitcase outside the hotel, Chan returned to Hong Kong where he admitted to the crime.
+
+However, [due to there being no formal extradition law between Hong Kong and Taiwan](https://youtu.be/PCokRDKR89c?t=162), there was no legal way to punish Chan. [This drove Hong Kong's authorities to pass a new bill](https://www.scmp.com/news/hong-kong/law-and-crime/article/3008099/sentence-man-who-killed-girlfriend-taiwan-sets), which would allow the extradition of criminals to other parts of China, including the mainland. However, the bill only allows extradition for crimes which are [punishable by more than seven years' imprisonment in Hong Kong](https://globalnews.ca/news/5373041/hong-kong-extradition-bill/), and specify that [Hong Kong's courts would have the final say whether to proceed with any extradition request.](https://www.chinadailyhk.com/articles/173/237/156/1559883837099.html) The petition to push for the Fugitive Amendment Bill [received over 700,000 signatures in less than two months](http://www.thestandard.com.hk/section-news.php?id=208445), with each signature being given alongside the person's name and ID.
+
+[The first demonstrations against the bill took place on March 31, 2019](https://en.wikipedia.org/wiki/2019_Hong_Kong_anti-extradition_bill_protests#31_March_demonstration), and included several thousand attendees. Several more demonstrations were held with the largest of these being the annual July 1 march, which saw an attendance of over 250,000 people according to facial recognition software. Protest demands include: [withdrawing the extradition bill, rescinding the characterization of the protests as 'riots', discharging all arrested protestors, launching an independent inquiry to crack down on police misconduct, and the resignation of Hong Kong's Chief Executive, Carrie Lam.](https://www.scmp.com/comment/opinion/article/3021262/protest-demands-are-impossible-meet)
+
 ### Polls/infographics:
 
 * [As of 2017, more than 60% of Hong Kong citizens do not support the idea of independence for Hong Kong vs. 11.4% supporting independence.](https://i.redd.it/tc1txp3kgee31.png) Less than a year before this, the ratio was 57.4 % to 17.6%, suggesting a growing degree of assimilation of Hong Kong and mainland China.
