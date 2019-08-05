@@ -9,7 +9,7 @@
 ***
 * [Background and Reasons behind the Protest](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#background-and-reasons-behind-the-protest)
 * [Important Polls and Infographics](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#important-pollsinfographics)
-* [Acts of Violence Committed by Protestors](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#violence-committed-by-protestors)
+* [Acts of Violence and Disruption Committed by Protestors](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#violence-and-disruption-committed-by-protestors)
 * [Pro-China Rallies and Demonstrations](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#pro-china-rallies-and-demonstrations)
 * [Testimonies from Important/Notable Persons](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#testimonies-from-relevantnotable-persons)
 * [Debunking Fake News and False Rumours](https://github.com/TheCrypticMan/Essays/wiki/Hong-Kong-Protests#debunking-fake-news-and-false-rumours)
