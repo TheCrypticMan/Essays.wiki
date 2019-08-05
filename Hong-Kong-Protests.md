@@ -59,6 +59,21 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * July 23, 2019: Rioters [vandalize the graves](https://i.imgur.com/BZDKWtF.jpg) of the parents of Junius Ho - a famous HK lawyer and politician.
 
+* A picture showing [molotov cocktails impacting against riot police shields](https://www.reddit.com/r/Sino/comments/cg2a4o/peaceful_molotov_cocktails/) during HK protests.
+
+* July 21, 2019: [HK police arrest three men over largest bomb plot,](https://www.scmp.com/news/hong-kong/law-and-crime/article/3019513/two-three-men-arrested-over-hong-kongs-biggest-bomb) finding powerful explosives as well as 10 petrol bombs and anti-extradition material. Two of the three men are members of pro-independence organizations. Police say that this is the largest seizure of explosives since 1997; the year when Hong Kong was first reunited with China.
+
+* July 21, 2019: [Rioters deface the insignia of the PRC above an office.](https://i.imgur.com/ujMqquO.jpg) On the same say, rioters [vandalize the Hong Kong liaison office,](https://i.imgur.com/QPnE11L.jpg) defacing it with graffiti.
+
+* July 21, 2019: Blackshirt rioters block streets, surround cars, force a driver out, [and proceed to mob him](https://twitter.com/phila_siu/status/1152912314951196677?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1152912314951196677&ref_url=https%3A%2F%2Fwww.scmp.com%2Fnews%2Fhong-kong%2Fpolitics%2Farticle%2F3019484%2Fprotesters-spill-beyond-end-point-third-major-march-against) and repeatedly hit him with sticks and bats. The man was knocked unconscious and had to receive medical aid.
+
+* July 21, 2019: [A rioter is seen running with a brick in one hand and some sort of makeshift weapon in the other.](https://i.redd.it/idj61ciarpb31.jpg)
+
+
+
+ 
+
+
 ***
 
 # Pro-China Rallies and Demonstrations
@@ -66,6 +81,10 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 * August 3, 2019: [Tens of thousands gather to support HK's embattled police force.](https://www.scmp.com/news/hong-kong/politics/article/3021321/thousands-rally-support-hong-kongs-embattled-police-force) Police estimates say attendance peaked at 26,000, while organizers claim an attendance of 90,000.
 
 * [Support pours in for HK police, many of whose identities have been deliberately exposed and leaked.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
+
+* July 20, 2019: Organizers claim an attendance of 316,000 while police say 106,000 attended [a rally in Tamar park](https://www.scmp.com/news/hong-kong/politics/article/3019450/government-supporters-turn-out-hundreds-thousands-hong-kong) supporting HK's police force. Attendees call for the police to be respected amid the riots, carrying the slogan _Safeguard Hong Kong_.
+
+* 30 June, 2019: [A counter-protest is held in Tamar park](https://www.scmp.com/news/hong-kong/politics/article/3016689/thousands-gather-tamar-park-support-hong-kong-police-and) supporting Hong Kong's embattled police force. Organizers claim an attendance of 165,000 while police put the number at 53,000. Some of the demonstrators wave the flag and play the anthem of the PRC.
 
 ***
 
