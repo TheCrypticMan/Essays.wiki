@@ -49,11 +49,13 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * July 30, 2019: [A large mob of protestors violently chase after five retreating police officers.](https://twitter.com/StellaLeeHKnews/status/1156261226021654528) The protestors throw water bottles and umbrellas at the officers as they are backing, and then running, away. Several individuals then hit the officers across the back with more umbrellas and a plastic frame.
 
-* July 30, 2019: [Hundreds of protestors disrupt trains during rush hour](https://www.bbc.com/news/world-asia-china-49161816) while others blocked entrances, or sounded emergency alarms. Crowds of passengers became stuck on subway platforms, unable to leave for several hours. This follows a similar incident from a week earlier, where trains were similarly blocked from leaving.
+* July 30, 2019: [Hundreds of protestors disrupt trains during rush hour](https://www.bbc.com/news/world-asia-china-49161816) while others blocked entrances, or sounded emergency alarms. Crowds of passengers became stuck on subway platforms, unable to leave for several hours. This follows a similar incident from a week earlier, [where trains were similarly blocked from leaving.](https://www.scmp.com/news/hong-kong/politics/article/3019845/extradition-bill-protesters-cause-rush-hour-chaos-hong-kong)
 
 * July 28, 2019: [An individual posts their experiences of being in the area of a HK protest](https://www.reddit.com/r/Sino/comments/ciw0op/my_photos_of_the_hong_kong_protest_causeway_bay/) in Causeway Bay. Testimony includes seeing blackshirt protestors ripping up pedestrian street fences and using them as barricades, as well as being assaulted by four blackshirts trying to force them to delete photos. Pictures of [barricaded streets](https://imgur.com/P05F1CT) and [vandalism](https://imgur.com/yPWCqQ5) are included in the post.
 
 * July 24, 2019: SCMP (HK-based outlet) posts a [video of clashes between pro-HK and pro-mainland parties.](https://www.youtube.com/watch?time_continue=10&v=4den52cRFfY) HK crowd is clearly seen as the more violent one, as some of its members begin physically attacking mainland students and then proceed to shout racial slurs and insults as they retreat.
+
+* July 23, 2019: Blackshirt rioters [attack and knock a random passer-by unconscious.](https://twitter.com/Edward_Tse/status/1153670954247020545) After the mob begins shouting at the man, another man urges him to back away and he and leaves, causing the mob to give chase, knock the man to the ground, and proceed to beat and kick him until he is unconscious.
 
 ***
 
