@@ -35,6 +35,8 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * [HK protestor pulls mom's hair, hurls dad to the ground and proceeds to repeatedly bash his head](https://twitter.com/JOEYchirps/status/1157090292480335873) after parents try to kick him out.
 
+* August 5, 2019: [rioters throw firebombs onto a police station](https://reddit-uploaded-video.s3-accelerate.amazonaws.com/t2_gfqhl%2Fi3vl5aa8qme31), evidently aiming to burn the vehicles.
+
 * August 3, 2019: [rioters violently harass and repeatedly attack a man.](https://www.youtube.com/watch?v=MmbRh_S_dhY) After other people manage to briefly halt the violence and try to escort the man away, the rioters are seen following him and attacking again. An individual then pours some unknown liquid over the man.
 
 * August 3, 2019: [rioters sling bricks at police station.](https://www.reddit.com/r/Sino/comments/cll40h/hong_kong_rioters_slingshotting_bricks_at_police/) - [More footage](https://www.youtube.com/watch?v=qotPsIbhVyA) showing lasers and eggs being used to damage and deface Tseung Kwan O police station on August 4, 2019.
