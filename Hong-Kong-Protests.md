@@ -31,7 +31,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 ***
 
-# Violence Committed by Protestors
+# Violence and Disruption Committed by Protestors
 
 * [HK protestor pulls mom's hair, hurls dad to the ground and proceeds to repeatedly bash his head](https://twitter.com/JOEYchirps/status/1157090292480335873) after parents try to kick him out.
 
@@ -48,6 +48,8 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 * [Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed, and the arrested individuals are to be released on a $1000 bail.
 
 * July 30, 2019: [A large mob of protestors violently chase after five retreating police officers.](https://twitter.com/StellaLeeHKnews/status/1156261226021654528) The protestors throw water bottles and umbrellas at the officers as they are backing, and then running, away. Several individuals then hit the officers across the back with more umbrellas and a plastic frame.
+
+* July 30, 2019: [Hundreds of protestors disrupt trains during rush hour](https://www.bbc.com/news/world-asia-china-49161816) while others blocked entrances, or sounded emergency alarms. Crowds of passengers became stuck on subway platforms, unable to leave for several hours. This follows a similar incident from a week earlier, where trains were similarly blocked from leaving.
 
 ***
 
@@ -80,3 +82,5 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 * [Harvard University conducts a "study" in which they pay HK individuals to protest.](https://twitter.com/JohnHolbein1/status/1088123210510389248) Said study deliberately misclassifies the HK protests as some 'antiauthoritarian' movement in their research paper, and further discredits itself by simply labelling countries like Russia as an 'authoritarian' country, [citing protests with attendance in the low thousands](https://www.rt.com/russia/465731-moscow-unsanctioned-protest-opposition/) while systematically ignoring the much larger protests in western countries, such as the Yellow Vest protests that have been [brutally and violently repressed](https://www.thelocal.fr/20190129/france-in-numbers-police-violence-during-yellow-vest-protests) over [the course of eight months and counting](https://en.wikipedia.org/wiki/Yellow_vests_movement). The stated goal of the study is to measure the [effect of the belief of a protest's turnout on the actual turnout.](https://academic.oup.com/qje/article/134/2/1021/5298503)
 
 * [A professional crier, who has shown up to multiple events surrounding the protests and engaged in fake drama, is exposed](https://www.youtube.com/watch?v=fHv5tqgWRuo)
+
+* After becoming confrontational with pro-China individuals, a woman is lightly nudged. [She then proceeds to very obviously fake a fall while calling security.](https://www.youtube.com/watch?v=C1rUn9GJVBQ&feature=youtu.be&t=360)
