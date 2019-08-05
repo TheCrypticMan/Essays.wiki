@@ -51,7 +51,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * July 30, 2019: [Hundreds of protestors disrupt trains during rush hour](https://www.bbc.com/news/world-asia-china-49161816) while others blocked entrances, or sounded emergency alarms. Crowds of passengers became stuck on subway platforms, unable to leave for several hours. This follows a similar incident from a week earlier, where trains were similarly blocked from leaving.
 
-* July 28, 2019: [An individual posts their experiences of being in the area of a HK protest](https://www.reddit.com/r/Sino/comments/ciw0op/my_photos_of_the_hong_kong_protest_causeway_bay/) in Causeway Bay. Testimony includes seeing blackshirt protestors ripping up pedestrian street fences and using them as barricades, as well as being assaulted by four blackshirts trying to force them to delete photos. Pictures of barricaded streets and vandalism are included in the post.
+* July 28, 2019: [An individual posts their experiences of being in the area of a HK protest](https://www.reddit.com/r/Sino/comments/ciw0op/my_photos_of_the_hong_kong_protest_causeway_bay/) in Causeway Bay. Testimony includes seeing blackshirt protestors ripping up pedestrian street fences and using them as barricades, as well as being assaulted by four blackshirts trying to force them to delete photos. Pictures of [barricaded streets](https://imgur.com/P05F1CT) and [vandalism](https://imgur.com/yPWCqQ5) are included in the post.
 
 ***
 
