@@ -49,6 +49,7 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 
 * August 3, 2019: [Tens of thousands gather to support HK's embattled police force.](https://www.scmp.com/news/hong-kong/politics/article/3021321/thousands-rally-support-hong-kongs-embattled-police-force) Police estimates say attendance peaked at 26,000, while organizers claim an attendance of 90,000.
 
+* [Support pours in for HK police, many of whose identities have been deliberately exposed and leaked.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
 
 ***
 
@@ -71,6 +72,4 @@ However, [due to there being no formal extradition law between Hong Kong and Tai
 * [Joey Gibson, creator of the Proud Boys organization, is seen waving an American flag in Hong Kong during the protests.](https://i.redd.it/j5n32x2jl2e31.jpg)
 
 * [Harvard University conducts a "study" in which they pay HK individuals to protest.](https://twitter.com/JohnHolbein1/status/1088123210510389248) Said study deliberately misclassifies the HK protests as some 'antiauthoritarian' movement in their research paper, and further discredits itself by simply labelling countries like Russia as an 'authoritarian' country, [citing protests with attendance in the low thousands](https://www.rt.com/russia/465731-moscow-unsanctioned-protest-opposition/) while systematically ignoring the much larger protests in western countries, such as the Yellow Vest protests that have been [brutally and violently repressed](https://www.thelocal.fr/20190129/france-in-numbers-police-violence-during-yellow-vest-protests) over [the course of eight months and counting](https://en.wikipedia.org/wiki/Yellow_vests_movement). The stated goal of the study is to measure the [effect of the belief of a protest's turnout on the actual turnout.](https://academic.oup.com/qje/article/134/2/1021/5298503)
-
-* [Support pours in for HK police, many of whose identities have been exposed.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
 
