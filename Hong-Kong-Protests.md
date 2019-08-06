@@ -41,6 +41,8 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 * August 5, 2019: [rioters hurl firebombs at a police station](https://reddit-uploaded-video.s3-accelerate.amazonaws.com/t2_gfqhl%2Fi3vl5aa8qme31) in Tsuen Wan district, evidently aiming to burn the vehicles parked next to it.
 
+* August 5, 2019: [Blackshirt rioters vandalize and spray-paint graffiti](https://www.reddit.com/r/Sino/comments/cmewj0/%E5%93%8E/) on a police van, while the police are forced to stay inside.
+
 * August 5, 2019: [rioters block traffic, surround and a vandalize car with driver still inside.](https://www.theguardian.com/world/live/2019/aug/05/hong-kong-protest-brings-city-to-standstill-ahead-of-carrie-lam-statement-live?page=with:block-5d47b7398f08c7e177d44bd9) Even while reporting on this incident, The British news outlet _The Guardian_ manages to take a pro-protestor stance, comparing the driver to the [Charlottesville car attack](https://en.wikipedia.org/wiki/Charlottesville_car_attack), and making the fairly ridiculous implication that the rioters wanted to ["assist"](https://youtu.be/9Z3LaHmXkYk?t=28) the driver. This is done despite claiming just seconds earlier that the driver was forced out of the car and their own video showing the car's front window having been [clearly damaged.](https://youtu.be/9Z3LaHmXkYk?t=3)
 
 * August 3, 2019: [rioters violently harass and repeatedly attack a man](https://www.youtube.com/watch?v=MmbRh_S_dhY) after he warns them not to make trouble. After other people manage to briefly halt the violence and try to escort the man away, the rioters are seen following him and attacking again. An individual then pours some unknown liquid over the man.
@@ -108,13 +110,17 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 * [TeleSUR creates a video exposing multiple false claims by anti-Mainland organizations and individuals.](https://twitter.com/telesurenglish/status/1157106967212699648) These claims include: the aforementioned misleading footage of South Korean riot police (gained over a million views on social media), and [an elderly woman who was shown as defending protestors](https://blogs.spectator.co.uk/2019/07/what-my-viral-hong-kong-protest-picture-taught-me-about-fake-news/) when she was, in fact, asking them to leave.
 
-# Miscellaneous
+# Foreign Meddling and Involvement in the Protests
+
+* Jimmy Lai, pro-western journalist and democracy advocate with ties to Hong Kong, [is seen meeting with national security advisor and infamous warmonger John Bolton in DC.](https://i.redd.it/8lrv55r1zq931.jpg)
+
+* [Harvard University conducts a "study" in which they pay HK individuals to protest.](https://twitter.com/JohnHolbein1/status/1088123210510389248) Said study deliberately misclassifies the HK protests as some 'antiauthoritarian' movement in their research paper, and further discredits itself by simply labelling countries like Russia as an 'authoritarian' country, [citing protests with attendance in the low thousands](https://www.rt.com/russia/465731-moscow-unsanctioned-protest-opposition/) while systematically ignoring the much larger protests in western countries, such as the enormous anti-corruption protests in [Puerto Rico](https://www.youtube.com/watch?v=LzALZX-9LjM), or the Yellow Vest protests that have been [brutally](https://edition.cnn.com/2019/07/14/europe/france-bastille-day-injured-yellow-vests-intl/index.html) and [violently repressed](https://www.thelocal.fr/20190129/france-in-numbers-police-violence-during-yellow-vest-protests) over [the course of eight months and counting.](https://en.wikipedia.org/wiki/Yellow_vests_movement) The stated goal of the study is to measure the [effect of the belief of a protest's turnout on the actual turnout.](https://academic.oup.com/qje/article/134/2/1021/5298503)
+
+* Hudson Institute China watcher [confirms on air](https://twitter.com/MaxBlumenthal/status/1158431397310320641?s=20) that the National Endowment for Democracy; the regime-change apparatus of the United States, has spent millions of dollars to mobilize and organize the protests.
 
 * [Joey Gibson, creator of the Proud Boys organization, is seen waving an American flag in Hong Kong during the protests.](https://i.redd.it/j5n32x2jl2e31.jpg)
 
-* Jimmy Lai, pro-western journalist and democracy advocate with ties to Hong Kong, [is seen meeting with national security advisor and infamous warmonger John Bolton in the White House.](https://i.redd.it/8lrv55r1zq931.jpg)
-
-* [Harvard University conducts a "study" in which they pay HK individuals to protest.](https://twitter.com/JohnHolbein1/status/1088123210510389248) Said study deliberately misclassifies the HK protests as some 'antiauthoritarian' movement in their research paper, and further discredits itself by simply labelling countries like Russia as an 'authoritarian' country, [citing protests with attendance in the low thousands](https://www.rt.com/russia/465731-moscow-unsanctioned-protest-opposition/) while systematically ignoring the much larger protests in western countries, such as the enormous anti-corruption protests in [Puerto Rico](https://www.youtube.com/watch?v=LzALZX-9LjM), or the Yellow Vest protests that have been [brutally](https://edition.cnn.com/2019/07/14/europe/france-bastille-day-injured-yellow-vests-intl/index.html) and [violently repressed](https://www.thelocal.fr/20190129/france-in-numbers-police-violence-during-yellow-vest-protests) over [the course of eight months and counting.](https://en.wikipedia.org/wiki/Yellow_vests_movement) The stated goal of the study is to measure the [effect of the belief of a protest's turnout on the actual turnout.](https://academic.oup.com/qje/article/134/2/1021/5298503)
+# Miscellaneous
 
 * [A professional crier, who has shown up to multiple events surrounding the protests and engaged in fake drama, is exposed](https://www.youtube.com/watch?v=fHv5tqgWRuo)
 
