@@ -48,13 +48,15 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 * August 5, 2019: [rioters block traffic, surround and a vandalize car with driver still inside.](https://www.theguardian.com/world/live/2019/aug/05/hong-kong-protest-brings-city-to-standstill-ahead-of-carrie-lam-statement-live?page=with:block-5d47b7398f08c7e177d44bd9) Even while reporting on this incident, The British news outlet _The Guardian_ manages to take a pro-protestor stance, comparing the driver to the [Charlottesville car attack](https://en.wikipedia.org/wiki/Charlottesville_car_attack), and making the fairly ridiculous implication that the rioters wanted to ["assist"](https://youtu.be/9Z3LaHmXkYk?t=28) the driver. This is done despite claiming just seconds earlier that the driver was forced out of the car and their own video showing the car's front window having been [clearly damaged.](https://youtu.be/9Z3LaHmXkYk?t=3)
 
+* August 5, 2019: [Blackshirt rioters arrive at a number of MTR stations and proceded to block doors and traffic,](https://view.inews.qq.com/a/20190805A0AJZU00?uid=#) closing down many transit routes across Hong Kong. Many of the angry, trapped commuters proceded to then beat up the rioters.
+
 * August 3, 2019: [rioters violently harass and repeatedly attack a man](https://www.youtube.com/watch?v=MmbRh_S_dhY) after he warns them not to make trouble. After other people manage to briefly halt the violence and try to escort the man away, the rioters are seen following him and attacking again. An individual then pours some unknown liquid over the man.
 
 * August 3, 2019: [rioters sling bricks at police station.](https://www.reddit.com/r/Sino/comments/cll40h/hong_kong_rioters_slingshotting_bricks_at_police/) - [More footage](https://www.youtube.com/watch?v=qotPsIbhVyA) showing lasers and eggs being used to damage and deface Tseung Kwan O police station.
 
-* HK police fire tear gas at rioters. [Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro) This happens after a march in Mong Kok was approved in the last minute, but the protestors proceed to veer off the approved route and incidents of vandalism are recorded, including against the Tsim Sha Tsui Police Station. Many other incidents occur leading up to the petrol bombs being thrown, including one incident where four black-clad protestors lower the PRC flag and throw it into the sea.
+* August 3, 2019: HK police fire tear gas at rioters. [Rioters hit back with petrol bombs.](https://www.scmp.com/news/hong-kong/politics/article/3021301/mong-kok-march-kicks-warnings-zero-tolerance-violence-pro) This happens after a march in Mong Kok was approved in the last minute, but the protestors proceed to veer off the approved route and incidents of vandalism are recorded, including against the Tsim Sha Tsui Police Station. Many other incidents occur leading up to the petrol bombs being thrown, including one incident where four black-clad protestors lower the PRC flag and throw it into the sea.
 
-* [Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed, and the arrested individuals are to be released on a $1000 bail.
+* August 1, 2019: [Andy Chan, founder of Hong Kong National Party (banned in Hong Kong), is arrested after police find multiple smoke bombs in an industrial area.](https://www.scmp.com/news/hong-kong/politics/article/3021065/andy-chan-founder-banned-hong-kong-national-party-among) Chan tells supporters not to be afraid of arrest, adding that ‘there is no turning back’. No formal charges have been placed, and the arrested individuals are to be released on a $1000 bail.
 
 * July 30, 2019: [A large mob of protestors violently chase after five retreating police officers.](https://twitter.com/StellaLeeHKnews/status/1156261226021654528) The protestors throw water bottles and umbrellas at the officers as they are backing, and then running, away. Several individuals then hit the officers across the back with more umbrellas and a plastic frame.
 
@@ -93,6 +95,8 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 # Pro-China Rallies and Demonstrations
 
+* August 4, 2019: After the previous day's incident where blackshirt rioters lowered the PRC flag and threw it into the sea, [a group of government supporters take the initiative to raise the flag](https://www.scmp.com/news/china/politics/article/3021357/pro-government-supporters-raise-chinese-flag-hong-kong) over Tsim Sha Tsui harbor, and proceed to sing the national anthem of the PRC. Former Chief Executive Leung Chun-ying promises a reward of 1 million HK dollars (127,000 USD) for anyone who can help the police arrest the people who desecrated the flag the day before.
+
 * August 3, 2019: [Tens of thousands gather to support HK's embattled police force.](https://www.scmp.com/news/hong-kong/politics/article/3021321/thousands-rally-support-hong-kongs-embattled-police-force) Police estimates say attendance peaked at 26,000, while organizers claim an attendance of 90,000.
 
 * [Support pours in for HK police, many of whose identities have been deliberately exposed and leaked.](http://www.globaltimes.cn/content/1160063.shtml) Messages and gifts are sent to HK police to express appreciation for their professionalism. The article goes on to provide first-hand accounts of the police workers' families being targeted, which include incidents of stalking, death threats leveled against the police and them, their spouses, and their children.
@@ -113,6 +117,8 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 # Debunking Fake News and False Rumours
 
+*
+
 * [BBC China correspondent Stephen McDonell tries to slander pro-Beijing Hong-Kongers], but misinterprets the writing on their banner. After getting called out for it, he proceeds to throw a tantrum in the comments.
 
 * [Online footage claims to show PLA garrison arresting HK protestors.](https://factcheck.afp.com/old-video-training-exercise-south-korean-riot-police) Further investigation reveals that the footage is an exercise help by South Korean riot police dating back to at least 2011.
@@ -121,13 +127,13 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 # Foreign Meddling and Involvement in the Protests
 
-* Jimmy Lai, pro-western journalist and democracy advocate with ties to Hong Kong, [is seen meeting with national security advisor and infamous warmonger John Bolton in DC.](https://i.redd.it/8lrv55r1zq931.jpg)
-
-* [Harvard University conducts a "study" in which they pay HK individuals to protest.](https://twitter.com/JohnHolbein1/status/1088123210510389248) Said study deliberately misclassifies the HK protests as some 'antiauthoritarian' movement in their research paper, and further discredits itself by simply labelling countries like Russia as an 'authoritarian' country, [citing protests with attendance in the low thousands](https://www.rt.com/russia/465731-moscow-unsanctioned-protest-opposition/) while systematically ignoring the much larger protests in western countries, such as the enormous anti-corruption protests in [Puerto Rico](https://www.youtube.com/watch?v=LzALZX-9LjM), or the Yellow Vest protests that have been [brutally](https://edition.cnn.com/2019/07/14/europe/france-bastille-day-injured-yellow-vests-intl/index.html) and [violently repressed](https://www.thelocal.fr/20190129/france-in-numbers-police-violence-during-yellow-vest-protests) over [the course of eight months and counting.](https://en.wikipedia.org/wiki/Yellow_vests_movement) The stated goal of the study is to measure the [effect of the belief of a protest's turnout on the actual turnout.](https://academic.oup.com/qje/article/134/2/1021/5298503)
-
 * Hudson Institute China watcher [confirms on air](https://twitter.com/MaxBlumenthal/status/1158431397310320641?s=20) that the National Endowment for Democracy; the regime-change apparatus of the United States, has spent millions of dollars to mobilize and organize the protests.
 
 * [Joey Gibson, creator of the Proud Boys organization, is seen waving an American flag in Hong Kong during the protests.](https://i.redd.it/j5n32x2jl2e31.jpg)
+
+* Jimmy Lai, pro-western journalist and democracy advocate with ties to Hong Kong, [is seen meeting with national security advisor and infamous warmonger John Bolton in DC.](https://i.redd.it/8lrv55r1zq931.jpg)
+
+* [Harvard University conducts a "study" in which they pay HK individuals to protest.](https://twitter.com/JohnHolbein1/status/1088123210510389248) Said study deliberately misclassifies the HK protests as some 'antiauthoritarian' movement in their research paper, and further discredits itself by simply labelling countries like Russia as an 'authoritarian' country, [citing protests with attendance in the low thousands](https://www.rt.com/russia/465731-moscow-unsanctioned-protest-opposition/) while systematically ignoring the much larger protests in western countries, such as the enormous anti-corruption protests in [Puerto Rico](https://www.youtube.com/watch?v=LzALZX-9LjM), or the Yellow Vest protests that have been [brutally](https://edition.cnn.com/2019/07/14/europe/france-bastille-day-injured-yellow-vests-intl/index.html) and [violently repressed](https://www.thelocal.fr/20190129/france-in-numbers-police-violence-during-yellow-vest-protests) over [the course of eight months and counting.](https://en.wikipedia.org/wiki/Yellow_vests_movement) The stated goal of the study is to measure the [effect of the belief of a protest's turnout on the actual turnout.](https://academic.oup.com/qje/article/134/2/1021/5298503)
 
 # Miscellaneous
 
