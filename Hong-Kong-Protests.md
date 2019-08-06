@@ -40,6 +40,8 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 * [HK protestor pulls mom's hair, hurls dad to the ground and proceeds to repeatedly bash his head](https://twitter.com/JOEYchirps/status/1157090292480335873) after parents try to kick him out.
 
+* August 5, 2019: After surrounding an expensive car and forcing its driver out, several blackshirt rioters hit him across the head. [Despite the driver being completely non-confrontational,](https://www.youtube.com/watch?v=Q5waC5_NzjY) the mob proceeds to smash his car with sticks and throws cans and water bottles.
+
 * August 5, 2019: [rioters hurl firebombs at a police station](https://reddit-uploaded-video.s3-accelerate.amazonaws.com/t2_gfqhl%2Fi3vl5aa8qme31) in Tsuen Wan district, evidently aiming to burn the vehicles parked next to it.
 
 * August 5, 2019: [Blackshirt rioters vandalize and spray-paint graffiti](https://www.reddit.com/r/Sino/comments/cmewj0/%E5%93%8E/) on a police van, while the police are forced to stay inside.
@@ -110,6 +112,8 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 ***
 
 # Debunking Fake News and False Rumours
+
+* [BBC China correspondent Stephen McDonell tries to slander pro-Beijing Hong-Kongers], but misinterprets the writing on their banner. After getting called out for it, he proceeds to throw a tantrum in the comments.
 
 * [Online footage claims to show PLA garrison arresting HK protestors.](https://factcheck.afp.com/old-video-training-exercise-south-korean-riot-police) Further investigation reveals that the footage is an exercise help by South Korean riot police dating back to at least 2011.
 
