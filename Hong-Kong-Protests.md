@@ -82,6 +82,10 @@ On July 9, 2019, Hong Kong's Chief Executive Carrie Lam [officially declared the
 
 * July 14, 2019: [Protestor assaults police constable, then bites off another officer's finger.](https://www.scmp.com/news/hong-kong/law-and-crime/article/3018831/hong-kong-protester-appears-court-accused-biting) This happens amid [unprecedented violence](https://www.reddit.com/r/Sino/comments/cd75q0/hong_kong_protestors_brutally_beat_onduty/) in Sha Tin, in which seven police officers are wounded and two police officers lose fingers. 
 
+* July 14, 2019: An especially brutal and violent video of the incident above [can be found here.](https://twitter.com/CarlZha/status/1151036969864052738) After a police officer is suddenly kicked with enough force to throw him off the escalator, a huge mob of blackshirt rioters surround and proceed to beat and kick him for a good portion of a minute. The officer is evidently knocked unconscious by the beating.
+
+* July 14, 2019: [Protesters target a news station](https://www.nytimes.com/2019/07/14/world/asia/hong-kong-protests-tvb.html) that is accused of being too friendly to Beijing. NYtimes manages to spin shutting down a pro-China news station as _"concern for the city's status as a regional bastion of press freedom"_, implying that it is being _"undermined by the Communist Party in China, where media controls are strict"_.
+
 
 ***
 
